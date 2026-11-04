@@ -26,7 +26,7 @@ const officers = [
     {
         title: "Treasurer",
         highlight: false,
-        officer: "Pradhyum Rajasekar",
+        officer: "Pradhyum Rajasekar, KE2JQN",
         netid: "pr483"
     },
     {
