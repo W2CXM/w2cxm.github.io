@@ -8,7 +8,7 @@ const officers = [
     {
         title: "President",
         highlight: true,
-        officer: "Tesla Lukow, KE2HFQ",
+        officer: "Tesla Lukow, AD2OA",
         netid: "tjl248"
     },
     {
